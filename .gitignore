@@ -1,0 +1,14 @@
+.env
+.env.*
+.vscode
+.idea
+__pycache__/
+*.pyc
+.dist/
+build/
+node_modules/
+venv/
+.venv/
+.DS_Store
+frontend/.next
+backend/vemanaverse.db

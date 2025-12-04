@@ -1,0 +1,2 @@
+"""VemanaVerse FastAPI application package."""
+
